@@ -118,5 +118,11 @@
     "status": "Game data",
     "detail": "Reported codes and unlock conditions.",
     "source": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"
+  },
+  {
+    "name": "GTA 6 Missions Map",
+    "status": "Mapping",
+    "detail": "Filter this schematic map by chapter and mark stops as visited in your browser. Pins show approximate positions.",
+    "source": "https://www.gta6missions.org/map/"
   }
 ]
